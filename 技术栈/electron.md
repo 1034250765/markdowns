@@ -22,11 +22,11 @@ Native API负责系统工具。
 
 **三种通信形态**
 
-| 场景 | 渲染进程侧 | 主进程侧 | 特点 |
-|---|---|---|---|
-| 渲染 → 主（单向通知） | `ipcRenderer.send(channel, ...args)` | `ipcMain.on(channel, (e, ...args) => {})` | 发完即走，不等返回值 |
-| 渲染 → 主（请求-响应） | `await ipcRenderer.invoke(channel, ...args)` | `ipcMain.handle(channel, async (e, ...args) => {})` | 返回 Promise，现代写法首选 |
-| 主 → 渲染（主动推送） | `ipcRenderer.on(channel, (e, ...args) => {})` | `win.webContents.send(channel, ...args)` | 主进程需先拿到 `webContents` |
+| 场景            | 渲染进程侧                                         | 主进程侧                                                | 特点                    |
+| ------------- | --------------------------------------------- | --------------------------------------------------- | --------------------- |
+| 渲染 → 主（单向通知）  | `ipcRenderer.send(channel, ...args)`          | `ipcMain.on(channel, (e, ...args) => {})`           | 发完即走，不等返回值            |
+| 渲染 → 主（请求-响应） | `await ipcRenderer.invoke(channel, ...args)`  | `ipcMain.handle(channel, async (e, ...args) => {})` | 返回 Promise，现代写法首选     |
+| 主 → 渲染（主动推送）  | `ipcRenderer.on(channel, (e, ...args) => {})` | `win.webContents.send(channel, ...args)`            | 主进程需先拿到 `webContents` |
 
 **两条先记住的规矩**
 
