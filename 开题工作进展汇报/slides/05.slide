@@ -1,0 +1,109 @@
+<Slide style={{ width: 1280, height: 720, position: 'relative', background: '#FFFFFF', padding: 0 }}>
+    <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 6, background: '#1E4FA8' }} />
+
+    <Box style={{ position: 'absolute', top: 24, left: 40, width: 1200, flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
+        <Text style={{ fontSize: 15, color: '#3D7BD9', fontWeight: 'bold', letterSpacing: 1 }}>01 数据集的收集</Text>
+        <Text style={{ fontSize: 15, color: '#4A5568' }}>开题工作进展汇报</Text>
+    </Box>
+
+    <Box style={{ position: 'absolute', top: 76, left: 40, width: 1200, flexDirection: 'column' }}>
+        <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#1E4FA8' }}>14 个已标注目标检测数据集：场景、视角与采集差异</Text>
+    </Box>
+    <Box style={{ position: 'absolute', top: 136, left: 40, width: 1200, height: 1, background: '#D6DCE5' }} />
+
+    <Box style={{ position: 'absolute', top: 152, left: 40, width: 1200, height: 200, flexDirection: 'row', gap: 24 }}>
+        {[
+            {
+                icon: 'warehouse',
+                title: '室内牛舍与挤奶通道',
+                desc: '牛只在固定栏位内活动，背景结构稳定，遮挡主要来自栏杆与相邻牛只。',
+            },
+            {
+                icon: 'home',
+                title: '半开放牛场',
+                desc: '牛只可在棚内与运动场之间走动，背景兼有棚舍结构与开阔地面，光照随天气变化。',
+            },
+            {
+                icon: 'tree',
+                title: '户外牧场与开放网络图像',
+                desc: '含天然牧场与开放网络图像，背景最复杂，牛只姿态与拍摄距离差异最大。',
+            },
+        ].map((item, idx) => (
+            <Box key={idx} style={{
+                flex: 1,
+                flexDirection: 'column',
+                background: '#F7F9FC',
+                border: '1px solid #E5E7EB',
+                borderRadius: 6,
+                padding: 20,
+            }}>
+                <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 12 }}>
+                    <FAIcon name={item.icon} style={{ fill: '#1E4FA8', width: 26, height: 26, flexShrink: 0 }} />
+                    <Text style={{ fontSize: 24, fontWeight: 'bold', color: '#1A2230', lineHeight: 1.25, flex: 1 }}>{item.title}</Text>
+                </Box>
+                <Text style={{ fontSize: 20, color: '#4A5568', lineHeight: 1.5, marginTop: 14 }}>{item.desc}</Text>
+            </Box>
+        ))}
+    </Box>
+
+    <Box style={{ position: 'absolute', top: 372, left: 40, width: 1200, flexDirection: 'column' }}>
+        <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 16 }}>
+            <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#1A2230' }}>拍摄视角</Text>
+            {['顶视', '斜俯视', '侧视'].map((v, idx) => (
+                <Box key={idx} style={{
+                    background: '#E8EFF8',
+                    borderRadius: 20,
+                    paddingTop: 6,
+                    paddingBottom: 6,
+                    paddingLeft: 20,
+                    paddingRight: 20,
+                }}>
+                    <Text style={{ fontSize: 19, color: '#0E3F8C', fontWeight: 'bold' }}>{v}</Text>
+                </Box>
+            ))}
+        </Box>
+
+        <Text style={{ fontSize: 24, fontWeight: 'bold', color: '#1A2230', lineHeight: 1.3, marginTop: 14 }}>三处典型差异</Text>
+
+        <Box style={{ flexDirection: 'row', gap: 20, marginTop: 10 }}>
+            {[
+                { name: 'MooTrack360', issue: '鱼眼畸变与密集遮挡', detail: '畸变改变牛只轮廓，密集栏位造成牛体互相遮挡' },
+                { name: 'XGain', issue: '远距离小目标', detail: '拍摄距离远，牛只占像素少，细节特征不足' },
+                { name: '部分牛场影像', issue: '昼夜光照变化', detail: '同一场景白天与夜间成像差异大，对比度不稳定' },
+            ].map((d, idx) => (
+                <Box key={idx} style={{
+                    flex: 1,
+                    flexDirection: 'column',
+                    borderLeft: '3px solid #D9534F',
+                    paddingLeft: 16,
+                }}>
+                    <Text style={{ fontSize: 19, color: '#D9534F', fontWeight: 'bold', lineHeight: 1.3 }}>{d.name}</Text>
+                    <Text style={{ fontSize: 21, color: '#1A2230', fontWeight: 'bold', lineHeight: 1.3, marginTop: 4 }}>{d.issue}</Text>
+                    <Text style={{ fontSize: 18, color: '#4A5568', lineHeight: 1.4, marginTop: 4 }}>{d.detail}</Text>
+                </Box>
+            ))}
+        </Box>
+    </Box>
+
+    <Box style={{
+        position: 'absolute',
+        top: 596,
+        left: 40,
+        width: 1200,
+        height: 48,
+        background: '#E8EFF8',
+        borderRadius: 6,
+        justifyContent: 'center',
+        paddingLeft: 24,
+        paddingRight: 24,
+    }}>
+        <Text style={{ fontSize: 21, color: '#0E3F8C', fontWeight: 'bold', lineHeight: 1.3 }}>
+            域差异集中在几何畸变、目标尺度与光照三处，这三类是跨场景泛化要重点考察的迁移难点。
+        </Text>
+    </Box>
+
+    <Box style={{ position: 'absolute', top: 660, left: 40, width: 1200, flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
+        <Text style={{ fontSize: 14, color: '#4A5568' }}>牛只多模态视觉智能体 · 开题工作进展汇报</Text>
+        <Text style={{ fontSize: 14, color: '#1E4FA8', fontWeight: 'bold' }}>05</Text>
+    </Box>
+</Slide>

@@ -1,0 +1,50 @@
+<Slide style={{ width: 1280, height: 720, position: 'relative', background: '#FFFFFF', padding: 0 }}>
+    <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 720, background: '#FFFFFF' }} />
+
+    <Image
+        src="assets/cover_barn.png"
+        style={{ position: 'absolute', top: 0, right: 0, width: 668, height: 720, objectFit: 'cover' }}
+    />
+
+    <Box style={{ position: 'absolute', top: 0, left: 0, width: 12, height: 720, background: '#1E4FA8' }} />
+
+    <Box style={{ position: 'absolute', top: 84, left: 76, width: 520, flexDirection: 'column' }}>
+        <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 12, marginBottom: 22 }}>
+            <Box style={{ width: 44, height: 4, background: '#1E4FA8' }} />
+            <Text style={{ fontSize: 20, color: '#1E4FA8', fontWeight: 'bold', letterSpacing: 2 }}>
+                研究生开题工作进展汇报
+            </Text>
+        </Box>
+
+        <Text style={{ fontSize: 46, fontWeight: 'bold', color: '#1A2230', lineHeight: 1.3 }}>
+            面向精准养殖的牛只
+            <br />
+            多模态视觉智能体
+            <br />
+            及跨场景泛化研究
+        </Text>
+
+        <Text style={{ fontSize: 16, color: '#4A5568', lineHeight: 1.5, marginTop: 22, fontFamily: 'Times New Roman' }}>
+            CowAgent: A Multimodal Visual Agent for Cattle
+            <br />
+            Monitoring and Cross-Scenario Generalization
+        </Text>
+
+        <Box style={{ width: 88, height: 2, background: '#D6DCE5', marginTop: 34, marginBottom: 24 }} />
+
+        <Box style={{ flexDirection: 'column', gap: 12 }}>
+            <Box style={{ flexDirection: 'row', alignItems: 'baseline', gap: 16 }}>
+                <Text style={{ fontSize: 19, color: '#4A5568', width: 76 }}>汇报人</Text>
+                <Text style={{ fontSize: 19, color: '#1A2230', fontWeight: 'bold' }}>＿＿＿＿＿＿</Text>
+            </Box>
+            <Box style={{ flexDirection: 'row', alignItems: 'baseline', gap: 16 }}>
+                <Text style={{ fontSize: 19, color: '#4A5568', width: 76 }}>学院</Text>
+                <Text style={{ fontSize: 19, color: '#1A2230', fontWeight: 'bold' }}>＿＿＿＿＿＿＿＿</Text>
+            </Box>
+            <Box style={{ flexDirection: 'row', alignItems: 'baseline', gap: 16 }}>
+                <Text style={{ fontSize: 19, color: '#4A5568', width: 76 }}>日期</Text>
+                <Text style={{ fontSize: 19, color: '#1A2230', fontWeight: 'bold' }}>2026 年 12 月</Text>
+            </Box>
+        </Box>
+    </Box>
+</Slide>

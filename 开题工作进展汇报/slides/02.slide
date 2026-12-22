@@ -1,0 +1,66 @@
+<Slide style={{ width: 1280, height: 720, position: 'relative', background: '#FFFFFF', padding: 0 }}>
+    <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 720, background: '#FFFFFF' }} />
+
+    <Box style={{ position: 'absolute', top: 0, left: 0, width: 400, height: 720, background: '#0E3F8C' }} />
+
+    <Box style={{ position: 'absolute', top: 232, left: 64, width: 280, flexDirection: 'column' }}>
+        <Text style={{ fontSize: 22, color: '#8FB4E8', letterSpacing: 3 }}>CONTENTS</Text>
+        <Text style={{ fontSize: 52, fontWeight: 'bold', color: '#FFFFFF', marginTop: 12 }}>汇报内容</Text>
+        <Box style={{ width: 64, height: 3, background: '#3D7BD9', marginTop: 28 }} />
+        <Text style={{ fontSize: 19, color: '#C6D8F2', lineHeight: 1.6, marginTop: 28 }}>
+            三段工作按「数据 — 平台 —
+            <br />
+            智能体」的顺序推进：先把
+            <br />
+            数据集收齐，再把承载数据
+            <br />
+            的网站做起来，最后给出
+            <br />
+            智能体的研究计划。
+        </Text>
+    </Box>
+
+    <Box style={{ position: 'absolute', top: 120, left: 472, width: 736, flexDirection: 'column', gap: 40 }}>
+        {[
+            {
+                no: '01',
+                title: '数据集的收集',
+                desc: '134 条牛只相关候选数据集逐条筛查，100 条可收录记录整理为 17 类用途；14 个已标注目标检测数据集的场景、视角与采集差异。',
+                range: 'P4 – P5',
+            },
+            {
+                no: '02',
+                title: '数据集网站建设',
+                desc: 'CowCV Web 数据门户的功能边界；服务端由 FastAPI 重写为 Go Gin，图像工具拆为 Python 微服务；PostgreSQL + pgvector、Redis 与 Nest.js 的优化。',
+                range: 'P7 – P10',
+            },
+            {
+                no: '03',
+                title: '牛只养殖智能体计划',
+                desc: '以 11 个专家模块支撑的 CowAgent 智能体：与已有工作的差异、主控 Agent 的工具调用机制、四条研究主线与多模态问答 Benchmark。',
+                range: 'P12 – P17',
+            },
+        ].map((item, idx) => (
+            <Box key={idx} style={{ flexDirection: 'row', gap: 28, alignItems: 'flex-start' }}>
+                <Box style={{
+                    width: 76,
+                    height: 76,
+                    background: '#E8EFF8',
+                    borderRadius: 6,
+                    justifyContent: 'center',
+                    alignItems: 'center',
+                    flexShrink: 0,
+                }}>
+                    <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#1E4FA8' }}>{item.no}</Text>
+                </Box>
+                <Box style={{ flex: 1, flexDirection: 'column' }}>
+                    <Box style={{ flexDirection: 'row', alignItems: 'baseline', justifyContent: 'space-between' }}>
+                        <Text style={{ fontSize: 30, fontWeight: 'bold', color: '#1A2230' }}>{item.title}</Text>
+                        <Text style={{ fontSize: 17, color: '#3D7BD9', fontWeight: 'bold' }}>{item.range}</Text>
+                    </Box>
+                    <Text style={{ fontSize: 19, color: '#4A5568', lineHeight: 1.6, marginTop: 10 }}>{item.desc}</Text>
+                </Box>
+            </Box>
+        ))}
+    </Box>
+</Slide>

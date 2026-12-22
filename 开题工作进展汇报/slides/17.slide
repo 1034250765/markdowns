@@ -1,0 +1,75 @@
+<Slide style={{ width: 1280, height: 720, position: 'relative', background: '#FFFFFF', padding: 0 }}>
+    <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 6, background: '#1E4FA8' }} />
+
+    <Box style={{ position: 'absolute', top: 24, left: 40, width: 1200, flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
+        <Text style={{ fontSize: 15, color: '#3D7BD9', fontWeight: 'bold', letterSpacing: 1 }}>03 牛只养殖智能体计划</Text>
+        <Text style={{ fontSize: 15, color: '#4A5568' }}>开题工作进展汇报</Text>
+    </Box>
+
+    <Box style={{ position: 'absolute', top: 76, left: 40, width: 1200, flexDirection: 'column' }}>
+        <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#1E4FA8' }}>三个差异化方向与实施顺序</Text>
+    </Box>
+    <Box style={{ position: 'absolute', top: 136, left: 40, width: 1200, height: 1, background: '#D6DCE5' }} />
+
+    <Image
+        src="assets/active_perception.png"
+        style={{ position: 'absolute', top: 152, left: 40, width: 400, height: 250, objectFit: 'cover', borderRadius: 6 }}
+    />
+
+    <Box style={{ position: 'absolute', top: 420, left: 40, width: 400, flexDirection: 'column' }}>
+        <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#1A2230', lineHeight: 1.3 }}>主动视觉感知</Text>
+        <Text style={{ fontSize: 19, color: '#4A5568', lineHeight: 1.5, marginTop: 8 }}>
+            证据不足时重新抽帧、切换摄像头、放大局部区域，这是与固定流程问答系统的关键区别。
+        </Text>
+    </Box>
+
+    <Box style={{ position: 'absolute', top: 152, left: 480, width: 760, flexDirection: 'column' }}>
+        <Text style={{ fontSize: 24, fontWeight: 'bold', color: '#1A2230', lineHeight: 1.3 }}>三个差异化方向</Text>
+
+        <Box style={{ flexDirection: 'column', gap: 10, marginTop: 12 }}>
+            {[
+                { no: '01', title: '跨数据集、跨牧场的智能体泛化能力', desc: '不只在一个数据集上测通，而是考察换牧场、换采集条件后还剩多少能力。' },
+                { no: '02', title: '能主动调用视觉工具、回查证据的智能体', desc: '证据不足时重新抽帧、切换摄像头、放大局部区域，而非按固定顺序跑一遍。' },
+                { no: '03', title: '面向多任务牛只视觉理解的统一评测基准', desc: '把九类问答任务纳入同一套评测口径，使不同方法可直接比较。' },
+            ].map((d, idx) => (
+                <Box key={idx} style={{
+                    flexDirection: 'row',
+                    gap: 16,
+                    alignItems: 'flex-start',
+                    background: idx === 0 ? '#E8EFF8' : '#F7F9FC',
+                    border: idx === 0 ? '1px solid #3D7BD9' : '1px solid #E5E7EB',
+                    borderRadius: 6,
+                    padding: 16,
+                }}>
+                    <Text style={{ fontSize: 24, fontWeight: 'bold', color: '#3D7BD9', lineHeight: 1.3 }}>{d.no}</Text>
+                    <Box style={{ flex: 1, flexDirection: 'column' }}>
+                        <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#1A2230', lineHeight: 1.3 }}>{d.title}</Text>
+                        <Text style={{ fontSize: 19, color: '#4A5568', lineHeight: 1.4, marginTop: 4 }}>{d.desc}</Text>
+                    </Box>
+                </Box>
+            ))}
+        </Box>
+    </Box>
+
+    <Box style={{
+        position: 'absolute',
+        top: 596,
+        left: 40,
+        width: 1200,
+        height: 48,
+        background: '#E8EFF8',
+        borderRadius: 6,
+        justifyContent: 'center',
+        paddingLeft: 24,
+        paddingRight: 24,
+    }}>
+        <Text style={{ fontSize: 21, color: '#0E3F8C', fontWeight: 'bold', lineHeight: 1.3 }}>
+            已有牛场视频问答工作在同一数据集上达到 77.6% 准确率，说明方向可行，也说明单纯实现问答创新空间有限。
+        </Text>
+    </Box>
+
+    <Box style={{ position: 'absolute', top: 660, left: 40, width: 1200, flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
+        <Text style={{ fontSize: 14, color: '#4A5568' }}>牛只多模态视觉智能体 · 开题工作进展汇报</Text>
+        <Text style={{ fontSize: 14, color: '#1E4FA8', fontWeight: 'bold' }}>17</Text>
+    </Box>
+</Slide>

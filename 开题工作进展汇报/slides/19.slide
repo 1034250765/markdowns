@@ -1,0 +1,30 @@
+<Slide style={{ width: 1280, height: 720, position: 'relative', background: '#FFFFFF', padding: 0 }}>
+    <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 720, background: '#F7F9FC' }} />
+
+    <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 8, background: '#1E4FA8' }} />
+
+    <Box style={{ position: 'absolute', top: 200, left: 140, width: 1000, flexDirection: 'column', alignItems: 'center' }}>
+        <Text style={{ fontSize: 64, fontWeight: 'bold', color: '#1A2230', textAlign: 'center' }}>感谢与讨论</Text>
+
+        <Box style={{ width: 88, height: 3, background: '#1E4FA8', marginTop: 28 }} />
+
+        <Text style={{ fontSize: 22, color: '#4A5568', lineHeight: 1.6, textAlign: 'center', marginTop: 32 }}>
+            数据集收集收齐 17 类任务方向，数据集网站承载数据与结果，
+            <br />
+            智能体计划给出工具调用机制、评测基准与跨场景泛化路线。
+        </Text>
+
+        <Box style={{ flexDirection: 'row', gap: 56, marginTop: 56 }}>
+            {[
+                { label: '汇报人', value: '＿＿＿＿＿＿' },
+                { label: '学院', value: '＿＿＿＿＿＿＿＿' },
+                { label: '日期', value: '2026 年 12 月' },
+            ].map((item, idx) => (
+                <Box key={idx} style={{ flexDirection: 'row', alignItems: 'baseline', gap: 12 }}>
+                    <Text style={{ fontSize: 19, color: '#4A5568' }}>{item.label}</Text>
+                    <Text style={{ fontSize: 19, color: '#1A2230', fontWeight: 'bold' }}>{item.value}</Text>
+                </Box>
+            ))}
+        </Box>
+    </Box>
+</Slide>

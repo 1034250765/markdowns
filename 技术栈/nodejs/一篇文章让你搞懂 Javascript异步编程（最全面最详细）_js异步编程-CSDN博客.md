@@ -293,6 +293,8 @@ js1234567891011121314151617
 
 由于Promise只能改变一次状态，因此then()方法的两个函数参数实现是互斥的，我们可以省略其中一个参数从而更加关注另外一种状态改变的参数。如果只想提供reject状态的函数参数，则在resolve函数参数传入undefined即可。
 
+期约对象执行.then()会把期约的最终返回值传递给它的参数（函数）。
+
 ```js
 let promise = new Promise(resolve => { // 省略reject
   setTimeout(() => resolve("done!"), 1000);

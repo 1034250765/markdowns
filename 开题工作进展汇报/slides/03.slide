@@ -1,0 +1,28 @@
+<Slide style={{ width: 1280, height: 720, position: 'relative', background: '#FFFFFF', padding: 0 }}>
+    <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 720, background: '#F7F9FC' }} />
+
+    <Box style={{ position: 'absolute', top: 0, left: 0, width: 12, height: 720, background: '#1E4FA8' }} />
+
+    <Box style={{ position: 'absolute', top: 168, left: 96, width: 300, flexDirection: 'column' }}>
+        <Text style={{ fontSize: 180, fontWeight: 'bold', color: '#1E4FA8', lineHeight: 1 }}>01</Text>
+    </Box>
+
+    <Box style={{ position: 'absolute', top: 274, left: 456, width: 736, height: 1, background: '#D6DCE5' }} />
+
+    <Box style={{ position: 'absolute', top: 190, left: 456, width: 736, flexDirection: 'column' }}>
+        <Text style={{ fontSize: 56, fontWeight: 'bold', color: '#1A2230' }}>数据集的收集</Text>
+
+        <Box style={{ flexDirection: 'column', gap: 20, marginTop: 116 }}>
+            {[
+                '134 条牛只相关候选数据集记录逐条筛查，登记数据入口、规模、采集条件与标注方式',
+                '100 条可收录或有条件收录的记录按用途整理为 17 类任务',
+                '14 个已标注目标检测数据集，覆盖室内牛舍、挤奶通道、半开放牛场与户外牧场',
+            ].map((t, idx) => (
+                <Box key={idx} style={{ flexDirection: 'row', gap: 16, alignItems: 'flex-start' }}>
+                    <Box style={{ width: 8, height: 8, background: '#3D7BD9', marginTop: 13, flexShrink: 0 }} />
+                    <Text style={{ fontSize: 22, color: '#4A5568', lineHeight: 1.5, flex: 1 }}>{t}</Text>
+                </Box>
+            ))}
+        </Box>
+    </Box>
+</Slide>

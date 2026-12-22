@@ -1,0 +1,93 @@
+<Slide style={{ width: 1280, height: 720, position: 'relative', background: '#FFFFFF', padding: 0 }}>
+    <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 6, background: '#1E4FA8' }} />
+
+    <Box style={{ position: 'absolute', top: 24, left: 40, width: 1200, flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
+        <Text style={{ fontSize: 15, color: '#3D7BD9', fontWeight: 'bold', letterSpacing: 1 }}>02 数据集网站建设</Text>
+        <Text style={{ fontSize: 15, color: '#4A5568' }}>开题工作进展汇报</Text>
+    </Box>
+
+    <Box style={{ position: 'absolute', top: 76, left: 40, width: 1200, flexDirection: 'column' }}>
+        <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#1E4FA8' }}>Gin 后端提供的 6 种图像预处理操作</Text>
+    </Box>
+    <Box style={{ position: 'absolute', top: 136, left: 40, width: 1200, height: 1, background: '#D6DCE5' }} />
+
+    <Image
+        src="assets/preprocess.png"
+        style={{ position: 'absolute', top: 152, left: 40, width: 420, height: 270, objectFit: 'cover', borderRadius: 6 }}
+    />
+
+    <Box style={{ position: 'absolute', top: 436, left: 40, width: 420, flexDirection: 'column' }}>
+        <Text style={{ fontSize: 20, color: '#4A5568', lineHeight: 1.55 }}>
+            一张原图经不同参数调用，得到对应的处理结果。接口由 Gin 暴露，具体算法由 Python 微服务实现。
+        </Text>
+    </Box>
+
+    <Box style={{ position: 'absolute', top: 152, left: 500, width: 740, height: 396 }}>
+        <Table
+            style={{ width: '100%', height: '100%' }}
+            defaultTextStyle={{ fontSize: 19, textAlign: 'left', color: '#1A2230' }}
+            defaultCellStyle={{
+                border: {
+                    left: { width: 1, color: '#D6DCE5' },
+                    right: { width: 1, color: '#D6DCE5' },
+                    top: { width: 1, color: '#D6DCE5' },
+                    bottom: { width: 1, color: '#D6DCE5' },
+                },
+                paddingLeft: 16,
+                paddingRight: 16,
+            }}
+            cells={[
+                [
+                    { text: '工具', textStyle: { bold: true, color: '#FFFFFF', fontSize: 20 }, cellStyle: { background: { color: '#1E4FA8' } } },
+                    { text: '支持的操作', textStyle: { bold: true, color: '#FFFFFF', fontSize: 20 }, cellStyle: { background: { color: '#1E4FA8' } } },
+                ],
+                [
+                    { text: '裁剪', textStyle: { bold: true, color: '#0E3F8C' } },
+                    '按指定比例居中裁剪，或按百分比、像素指定裁剪区域',
+                ],
+                [
+                    { text: '缩放', textStyle: { bold: true, color: '#0E3F8C' }, cellStyle: { background: { color: '#F7F9FC' } } },
+                    { text: '可指定目标宽高；只填一边时，另一边沿用原图尺寸', cellStyle: { background: { color: '#F7F9FC' } } },
+                ],
+                [
+                    { text: '翻转', textStyle: { bold: true, color: '#0E3F8C' } },
+                    '翻转图片',
+                ],
+                [
+                    { text: '旋转', textStyle: { bold: true, color: '#0E3F8C' }, cellStyle: { background: { color: '#F7F9FC' } } },
+                    { text: '旋转图片', cellStyle: { background: { color: '#F7F9FC' } } },
+                ],
+                [
+                    { text: '去噪', textStyle: { bold: true, color: '#0E3F8C' } },
+                    '使用中值滤波',
+                ],
+                [
+                    { text: '二值化', textStyle: { bold: true, color: '#0E3F8C' }, cellStyle: { background: { color: '#F7F9FC' } } },
+                    { text: '通过 segment: true 生成黑白图', cellStyle: { background: { color: '#F7F9FC' } } },
+                ],
+            ]}
+        />
+    </Box>
+
+    <Box style={{
+        position: 'absolute',
+        top: 596,
+        left: 40,
+        width: 1200,
+        height: 48,
+        background: '#E8EFF8',
+        borderRadius: 6,
+        justifyContent: 'center',
+        paddingLeft: 24,
+        paddingRight: 24,
+    }}>
+        <Text style={{ fontSize: 21, color: '#0E3F8C', fontWeight: 'bold', lineHeight: 1.3 }}>
+            裁剪与缩放支持多种参数形式，可直接覆盖数据集整理中的尺寸统一与目标区域截取需求。
+        </Text>
+    </Box>
+
+    <Box style={{ position: 'absolute', top: 660, left: 40, width: 1200, flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
+        <Text style={{ fontSize: 14, color: '#4A5568' }}>牛只多模态视觉智能体 · 开题工作进展汇报</Text>
+        <Text style={{ fontSize: 14, color: '#1E4FA8', fontWeight: 'bold' }}>09</Text>
+    </Box>
+</Slide>

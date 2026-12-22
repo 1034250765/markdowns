@@ -1,0 +1,110 @@
+<Slide style={{ width: 1280, height: 720, position: 'relative', background: '#FFFFFF', padding: 0 }}>
+    <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 6, background: '#1E4FA8' }} />
+
+    <Box style={{ position: 'absolute', top: 24, left: 40, width: 1200, flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
+        <Text style={{ fontSize: 15, color: '#3D7BD9', fontWeight: 'bold', letterSpacing: 1 }}>03 牛只养殖智能体计划</Text>
+        <Text style={{ fontSize: 15, color: '#4A5568' }}>开题工作进展汇报</Text>
+    </Box>
+
+    <Box style={{ position: 'absolute', top: 76, left: 40, width: 1200, flexDirection: 'column' }}>
+        <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#1E4FA8' }}>实施顺序：五个阶段与对应产出</Text>
+    </Box>
+    <Box style={{ position: 'absolute', top: 136, left: 40, width: 1200, height: 1, background: '#D6DCE5' }} />
+
+    <Box style={{ position: 'absolute', top: 152, left: 40, width: 1200, height: 280, flexDirection: 'row', gap: 16 }}>
+        {[
+            {
+                stage: '阶段一',
+                title: '数据解析与查询',
+                body: 'MmCows 数据解析、行为统计、自然语言查询。',
+                out: '可运行的 Agent 原型',
+            },
+            {
+                stage: '阶段二',
+                title: '接入视觉模型',
+                body: '接入检测、跟踪、识别、行为模型。',
+                out: '视频分析智能体',
+            },
+            {
+                stage: '阶段三',
+                title: '问答构建与评测',
+                body: '多数据集问答构建与跨域评测。',
+                out: 'CowAgent-Bench',
+            },
+            {
+                stage: '阶段四',
+                title: '智能体机制研究',
+                body: '动态工具调用、主动感知、多专家协作。',
+                out: '智能体算法研究',
+            },
+            {
+                stage: '阶段五',
+                title: '系统落地验证',
+                body: '知识库、Web 系统、实际牧场验证。',
+                out: '完整养殖辅助系统',
+            },
+        ].map((s, idx) => (
+            <Box key={idx} style={{
+                flex: 1,
+                flexDirection: 'column',
+                background: idx === 0 ? '#E8EFF8' : '#F7F9FC',
+                border: idx === 0 ? '1px solid #3D7BD9' : '1px solid #E5E7EB',
+                borderRadius: 6,
+                padding: 16,
+            }}>
+                <Text style={{ fontSize: 18, color: '#3D7BD9', fontWeight: 'bold', lineHeight: 1.2 }}>{s.stage}</Text>
+                <Text style={{ fontSize: 23, fontWeight: 'bold', color: '#1A2230', lineHeight: 1.3, marginTop: 6 }}>{s.title}</Text>
+                <Text style={{ fontSize: 19, color: '#4A5568', lineHeight: 1.45, marginTop: 10 }}>{s.body}</Text>
+                <Box style={{ flex: 1 }} />
+                <Box style={{ borderTop: '1px solid #D6DCE5', paddingTop: 12 }}>
+                    <Text style={{ fontSize: 17, color: '#4A5568', lineHeight: 1.2 }}>预期成果</Text>
+                    <Text style={{ fontSize: 19, color: '#0E3F8C', fontWeight: 'bold', lineHeight: 1.35, marginTop: 2 }}>{s.out}</Text>
+                </Box>
+            </Box>
+        ))}
+    </Box>
+
+    <Box style={{ position: 'absolute', top: 452, left: 40, width: 1200, flexDirection: 'column' }}>
+        <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#1A2230', lineHeight: 1.3 }}>需要提前考虑的四个问题</Text>
+        <Box style={{ flexDirection: 'row', gap: 20, marginTop: 10 }}>
+            {[
+                { t: '身份不统一', d: '不同牧场牛只 ID 无法关联，不能随意拼成历史档案' },
+                { t: '缺文本语料', d: '现有数据集以视觉为主，知识库需另外建设' },
+                { t: '疾病数据薄弱', d: '7 个健康条目混合眼底、超声、步态等不同任务' },
+                { t: '许可限制', d: '部分数据集为非商业许可，商业应用需单独考虑' },
+            ].map((item, idx) => (
+                <Box key={idx} style={{
+                    flex: 1,
+                    flexDirection: 'column',
+                    borderLeft: '3px solid #D9534F',
+                    paddingLeft: 12,
+                }}>
+                    <Text style={{ fontSize: 19, color: '#D9534F', fontWeight: 'bold', lineHeight: 1.3 }}>{item.t}</Text>
+                    <Text style={{ fontSize: 16, color: '#4A5568', lineHeight: 1.4, marginTop: 4 }}>{item.d}</Text>
+                </Box>
+            ))}
+        </Box>
+    </Box>
+
+    <Box style={{
+        position: 'absolute',
+        top: 596,
+        left: 40,
+        width: 1200,
+        height: 48,
+        background: '#E8EFF8',
+        borderRadius: 6,
+        justifyContent: 'center',
+        paddingLeft: 24,
+        paddingRight: 24,
+    }}>
+        <Text style={{ fontSize: 21, color: '#0E3F8C', fontWeight: 'bold', lineHeight: 1.3 }}>
+            第一阶段先用现成大模型与 MmCows 数据验证可行性，先让 Agent 学会调用模型，再逐步提升各模型能力。
+        </Text>
+    </Box>
+
+    <Box style={{ position: 'absolute', top: 660, left: 40, width: 1200, flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
+        <Text style={{ fontSize: 14, color: '#4A5568' }}>牛只多模态视觉智能体 · 开题工作进展汇报</Text>
+        <Text style={{ fontSize: 14, color: '#1E4FA8', fontWeight: 'bold' }}>18</Text>
+    </Box>
+</Slide>

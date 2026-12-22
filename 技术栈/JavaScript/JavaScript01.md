@@ -360,11 +360,11 @@ JavaScript 字符串用于存储和处理文本。
 
 ## 字符串属性
 
-|属性|描述|
-|---|---|
-|constructor|返回创建字符串属性的函数|
-|length|返回字符串的长度|
-|prototype|允许您向对象添加属性和方法|
+| 属性          | 描述            |
+| ----------- | ------------- |
+| constructor | 返回创建字符串属性的函数  |
+| length      | 返回字符串的长度      |
+| prototype   | 允许您向对象添加属性和方法 |
 
   
 
@@ -732,7 +732,49 @@ document.getElementById("demo").innerHTML = Runoob.hello();
 // 以上代码会报错
 ```
 
+## Generator 与异步迭代
+
+Generator 是一种特殊函数，可以**暂停和恢复**执行：
+
+```js
+function* generateSequence() { 
+yield 1; yield 2; yield 3; 
+} let generator = generateSequence();
+ generator.next(); // { value: 1, done: false } 
+ generator.next(); // { value: 2, done: false } 
+ generator.next(); // { value: 3, done: false } 
+ generator.next(); // { value: undefined, done: true } // Generator 是可迭代的 
+ for (let value of generateSequence()) { 
+ console.log(value); // 1, 2, 3 
+ }
+  [...generateSequence()]; // [1, 2, 3]
+```
 
 
+## yield 的双向传值
 
+`calc.next(3)` 会恢复生成器，让**上一次暂停的 `yield result` 表达式**求值为 `3`。
+
+```js
+function* calculator() { 
+let result = 0; 
+while (true) { 
+let value = yield result; // 向外产出 result，接收外部传入的 value 
+result += value; } 
+} let calc = calculator();
+ calc.next(); // { value: 0, done: false }（启动） 
+ calc.next(10); // { value: 10, done: false }（传入 10） 
+ calc.next(20); // { value: 30, done: false }（传入 20）
+```
+
+
+## yield* 委托
+`yield* 普通函数()` 会先调用普通函数，然后**逐个产出返回值里的元素**。只要返回值是可迭代对象，比如数组、字符串或 `Set`，就可以用 `yield*`
+```js 
+function* generateRange(start, end) {
+ for (let i = start; i <= end; i++)
+  { yield i; } } 
+  function* generateAll() { yield* generateRange(1, 3); // 委托给另一个 generator 
+  yield* generateRange(7, 9); }
+```
 

@@ -1,0 +1,71 @@
+<Slide style={{ width: 1280, height: 720, position: 'relative', background: '#FFFFFF', padding: 0 }}>
+    <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 6, background: '#1E4FA8' }} />
+
+    <Box style={{ position: 'absolute', top: 24, left: 40, width: 1200, flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
+        <Text style={{ fontSize: 15, color: '#3D7BD9', fontWeight: 'bold', letterSpacing: 1 }}>02 数据集网站建设</Text>
+        <Text style={{ fontSize: 15, color: '#4A5568' }}>开题工作进展汇报</Text>
+    </Box>
+
+    <Box style={{ position: 'absolute', top: 76, left: 40, width: 1200, flexDirection: 'column' }}>
+        <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#1E4FA8' }}>CowCV Web：牛只计算机视觉数据门户</Text>
+    </Box>
+    <Box style={{ position: 'absolute', top: 136, left: 40, width: 1200, height: 1, background: '#D6DCE5' }} />
+
+    <Image
+        src="assets/portal_ui.png"
+        style={{ position: 'absolute', top: 152, left: 40, width: 548, height: 430, objectFit: 'cover', borderRadius: 6 }}
+    />
+
+    <Box style={{ position: 'absolute', top: 152, left: 628, width: 612, flexDirection: 'column' }}>
+        <Text style={{ fontSize: 21, color: '#4A5568', lineHeight: 1.4 }}>
+            前端用 React / Vite，服务端提供数据与图像处理接口。
+        </Text>
+
+        <Box style={{ flexDirection: 'column', gap: 6, marginTop: 12 }}>
+            {[
+                { icon: 'th-large', title: '浏览数据集', desc: '按类别与来源列出本地牛只图像数据集，支持缩略图预览' },
+                { icon: 'info-circle', title: '查看数据集详情', desc: '规模、采集条件、标注方式与任务类型逐项可查' },
+                { icon: 'download', title: '下载数据集与模型文件', desc: '数据集压缩包与已训练模型权重分路径提供下载' },
+                { icon: 'plus-circle', title: '提交新数据集', desc: '录入元信息并上传图像与标注，进入本地数据池' },
+            ].map((item, idx) => (
+                <Box key={idx} style={{
+                    flexDirection: 'row',
+                    gap: 14,
+                    alignItems: 'flex-start',
+                    background: '#F7F9FC',
+                    border: '1px solid #E5E7EB',
+                    borderRadius: 6,
+                    padding: 9,
+                }}>
+                    <FAIcon name={item.icon} style={{ fill: '#1E4FA8', width: 24, height: 24, marginTop: 4, flexShrink: 0 }} />
+                    <Box style={{ flex: 1, flexDirection: 'column' }}>
+                        <Text style={{ fontSize: 24, fontWeight: 'bold', color: '#1A2230', lineHeight: 1.2 }}>{item.title}</Text>
+                        <Text style={{ fontSize: 19, color: '#4A5568', lineHeight: 1.4, marginTop: 2 }}>{item.desc}</Text>
+                    </Box>
+                </Box>
+            ))}
+        </Box>
+    </Box>
+
+    <Box style={{
+        position: 'absolute',
+        top: 596,
+        left: 40,
+        width: 1200,
+        height: 48,
+        background: '#E8EFF8',
+        borderRadius: 6,
+        justifyContent: 'center',
+        paddingLeft: 24,
+        paddingRight: 24,
+    }}>
+        <Text style={{ fontSize: 21, color: '#0E3F8C', fontWeight: 'bold', lineHeight: 1.3 }}>
+            门户把收上来的数据和测出来的结果放在同一处，数据集扩充与检测结论都从这里对外提供。
+        </Text>
+    </Box>
+
+    <Box style={{ position: 'absolute', top: 660, left: 40, width: 1200, flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
+        <Text style={{ fontSize: 14, color: '#4A5568' }}>牛只多模态视觉智能体 · 开题工作进展汇报</Text>
+        <Text style={{ fontSize: 14, color: '#1E4FA8', fontWeight: 'bold' }}>07</Text>
+    </Box>
+</Slide>

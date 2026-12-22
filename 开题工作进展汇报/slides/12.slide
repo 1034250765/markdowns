@@ -1,0 +1,141 @@
+<Slide style={{ width: 1280, height: 720, position: 'relative', background: '#FFFFFF', padding: 0 }}>
+    <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 6, background: '#1E4FA8' }} />
+
+    <Box style={{ position: 'absolute', top: 24, left: 40, width: 1200, flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
+        <Text style={{ fontSize: 15, color: '#3D7BD9', fontWeight: 'bold', letterSpacing: 1 }}>03 牛只养殖智能体计划</Text>
+        <Text style={{ fontSize: 15, color: '#4A5568' }}>开题工作进展汇报</Text>
+    </Box>
+
+    <Box style={{ position: 'absolute', top: 76, left: 40, width: 1200, flexDirection: 'column' }}>
+        <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#1E4FA8' }}>11 个专家模块：把 17 类任务组织成可调用的视觉工具</Text>
+    </Box>
+    <Box style={{ position: 'absolute', top: 136, left: 40, width: 1200, height: 1, background: '#D6DCE5' }} />
+
+    <Box style={{ position: 'absolute', top: 152, left: 40, width: 740, height: 424 }}>
+        <Table
+            style={{ width: '100%', height: '100%' }}
+            defaultTextStyle={{ fontSize: 17, textAlign: 'left', color: '#1A2230' }}
+            defaultCellStyle={{
+                border: {
+                    left: { width: 1, color: '#D6DCE5' },
+                    right: { width: 1, color: '#D6DCE5' },
+                    top: { width: 1, color: '#D6DCE5' },
+                    bottom: { width: 1, color: '#D6DCE5' },
+                },
+                paddingLeft: 12,
+                paddingRight: 12,
+            }}
+            cells={[
+                [
+                    { text: '专家模块', textStyle: { bold: true, color: '#FFFFFF', fontSize: 18 }, cellStyle: { background: { color: '#1E4FA8' } } },
+                    { text: '数量', textStyle: { bold: true, color: '#FFFFFF', fontSize: 18 }, cellStyle: { background: { color: '#1E4FA8' } } },
+                    { text: '代表数据集', textStyle: { bold: true, color: '#FFFFFF', fontSize: 18 }, cellStyle: { background: { color: '#1E4FA8' } } },
+                    { text: '可以实现的功能', textStyle: { bold: true, color: '#FFFFFF', fontSize: 18 }, cellStyle: { background: { color: '#1E4FA8' } } },
+                ],
+                [
+                    { text: '个体识别专家', textStyle: { bold: true, color: '#0E3F8C' } },
+                    '27',
+                    'C020、C056、C074',
+                    '判断这头牛是谁',
+                ],
+                [
+                    { text: '检测计数专家', textStyle: { bold: true, color: '#0E3F8C' }, cellStyle: { background: { color: '#F7F9FC' } } },
+                    { text: '23', cellStyle: { background: { color: '#F7F9FC' } } },
+                    { text: 'C011、C026、C073', cellStyle: { background: { color: '#F7F9FC' } } },
+                    { text: '判断画面中有多少头牛', cellStyle: { background: { color: '#F7F9FC' } } },
+                ],
+                [
+                    { text: '行为分析专家', textStyle: { bold: true, color: '#0E3F8C' } },
+                    '17',
+                    'C005、C024、C086',
+                    '采食、饮水、反刍、卧躺等',
+                ],
+                [
+                    { text: '体尺体重专家', textStyle: { bold: true, color: '#0E3F8C' }, cellStyle: { background: { color: '#F7F9FC' } } },
+                    { text: '10', cellStyle: { background: { color: '#F7F9FC' } } },
+                    { text: 'C028、C059、C095', cellStyle: { background: { color: '#F7F9FC' } } },
+                    { text: '估计体重、体高、体长', cellStyle: { background: { color: '#F7F9FC' } } },
+                ],
+                [
+                    { text: '姿态分析专家', textStyle: { bold: true, color: '#0E3F8C' } },
+                    '9',
+                    'C051、C052、C119',
+                    '提取身体关键点、分析姿态',
+                ],
+                [
+                    { text: '分割专家', textStyle: { bold: true, color: '#0E3F8C' }, cellStyle: { background: { color: '#F7F9FC' } } },
+                    { text: '9', cellStyle: { background: { color: '#F7F9FC' } } },
+                    { text: 'C011、C068、C117', cellStyle: { background: { color: '#F7F9FC' } } },
+                    { text: '提取牛体轮廓', cellStyle: { background: { color: '#F7F9FC' } } },
+                ],
+                [
+                    { text: '跟踪专家', textStyle: { bold: true, color: '#0E3F8C' } },
+                    '8',
+                    'C005、C073、C128',
+                    '跟踪牛只活动轨迹',
+                ],
+                [
+                    { text: '健康评估专家', textStyle: { bold: true, color: '#0E3F8C' }, cellStyle: { background: { color: '#F7F9FC' } } },
+                    { text: '7', cellStyle: { background: { color: '#F7F9FC' } } },
+                    { text: 'C077、C080、C094', cellStyle: { background: { color: '#F7F9FC' } } },
+                    { text: '跛行评估、部分疾病筛查', cellStyle: { background: { color: '#F7F9FC' } } },
+                ],
+                [
+                    { text: '体况评分专家', textStyle: { bold: true, color: '#0E3F8C' } },
+                    '6',
+                    'C050、C106、C112',
+                    '评估牛只肥瘦程度',
+                ],
+                [
+                    { text: '三维分析专家', textStyle: { bold: true, color: '#0E3F8C' }, cellStyle: { background: { color: '#F7F9FC' } } },
+                    { text: '4', cellStyle: { background: { color: '#F7F9FC' } } },
+                    { text: 'C014、C028、C059', cellStyle: { background: { color: '#F7F9FC' } } },
+                    { text: '三维重建与几何测量', cellStyle: { background: { color: '#F7F9FC' } } },
+                ],
+                [
+                    { text: '繁殖行为专家', textStyle: { bold: true, color: '#0E3F8C' } },
+                    '3',
+                    'C035、C064、C105',
+                    '发情相关行为分析',
+                ],
+            ]}
+        />
+    </Box>
+
+    <Image
+        src="assets/agent_hub.png"
+        style={{ position: 'absolute', top: 152, left: 812, width: 428, height: 240, objectFit: 'cover', borderRadius: 6 }}
+    />
+
+    <Box style={{ position: 'absolute', top: 404, left: 812, width: 428, flexDirection: 'column' }}>
+        <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#1A2230', lineHeight: 1.3 }}>模块之间由主控 Agent 调度</Text>
+        <Text style={{ fontSize: 19, color: '#4A5568', lineHeight: 1.45, marginTop: 6 }}>
+            11 个模块对应 11 组视觉工具接口，主控 Agent 判断该调用哪几个模块，并把输出汇总成一次回答。
+        </Text>
+        <Text style={{ fontSize: 17, color: '#4A5568', lineHeight: 1.4, marginTop: 8 }}>
+            表中数量含跨任务重复条目，部分数据仅提供辅助监督。
+        </Text>
+    </Box>
+
+    <Box style={{
+        position: 'absolute',
+        top: 596,
+        left: 40,
+        width: 1200,
+        height: 48,
+        background: '#E8EFF8',
+        borderRadius: 6,
+        justifyContent: 'center',
+        paddingLeft: 24,
+        paddingRight: 24,
+    }}>
+        <Text style={{ fontSize: 21, color: '#0E3F8C', fontWeight: 'bold', lineHeight: 1.3 }}>
+            专家模块的划分直接来自已收齐的数据集，不需要另外准备数据，智能体的工具集在起步阶段就是现成的。
+        </Text>
+    </Box>
+
+    <Box style={{ position: 'absolute', top: 660, left: 40, width: 1200, flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
+        <Text style={{ fontSize: 14, color: '#4A5568' }}>牛只多模态视觉智能体 · 开题工作进展汇报</Text>
+        <Text style={{ fontSize: 14, color: '#1E4FA8', fontWeight: 'bold' }}>12</Text>
+    </Box>
+</Slide>

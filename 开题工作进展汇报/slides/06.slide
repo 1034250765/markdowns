@@ -1,0 +1,28 @@
+<Slide style={{ width: 1280, height: 720, position: 'relative', background: '#FFFFFF', padding: 0 }}>
+    <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 720, background: '#F7F9FC' }} />
+
+    <Box style={{ position: 'absolute', top: 0, left: 0, width: 12, height: 720, background: '#1E4FA8' }} />
+
+    <Box style={{ position: 'absolute', top: 168, left: 96, width: 300, flexDirection: 'column' }}>
+        <Text style={{ fontSize: 180, fontWeight: 'bold', color: '#1E4FA8', lineHeight: 1 }}>02</Text>
+    </Box>
+
+    <Box style={{ position: 'absolute', top: 274, left: 456, width: 736, height: 1, background: '#D6DCE5' }} />
+
+    <Box style={{ position: 'absolute', top: 190, left: 456, width: 736, flexDirection: 'column' }}>
+        <Text style={{ fontSize: 56, fontWeight: 'bold', color: '#1A2230' }}>数据集网站建设</Text>
+
+        <Box style={{ flexDirection: 'column', gap: 20, marginTop: 116 }}>
+            {[
+                'CowCV Web 数据门户：浏览数据集、查看详情、下载数据与模型、提交新数据集',
+                '服务端重构：Go Gin 主服务承担并发与异步 IO，Python 图像工具独立为微服务',
+                '存储与前端优化：PostgreSQL + pgvector、Redis 缓存、Nest.js 优化路由与首屏',
+            ].map((t, idx) => (
+                <Box key={idx} style={{ flexDirection: 'row', gap: 16, alignItems: 'flex-start' }}>
+                    <Box style={{ width: 8, height: 8, background: '#3D7BD9', marginTop: 13, flexShrink: 0 }} />
+                    <Text style={{ fontSize: 22, color: '#4A5568', lineHeight: 1.5, flex: 1 }}>{t}</Text>
+                </Box>
+            ))}
+        </Box>
+    </Box>
+</Slide>
